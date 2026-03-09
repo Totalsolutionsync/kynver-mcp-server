@@ -1,0 +1,22 @@
+{
+  "name": "@kynver-app/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing Kynver operations as tools for AI assistants and IDEs",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": { "kynver-mcp-server": "dist/index.js" },
+  "scripts": {
+    "build": "node --max-old-space-size=8192 ../../node_modules/typescript/bin/tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.6"
+  },
+  "mcpName": "kynver"
+}
