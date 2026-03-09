@@ -2,6 +2,10 @@
 
 MCP (Model Context Protocol) server that exposes Kynver operations as **tools** for AI assistants and IDEs (Cursor, Claude Desktop, GitHub Copilot).
 
+<a href="https://glama.ai/mcp/servers/Totalsolutionsync/kynver">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/Totalsolutionsync/kynver/badge" alt="Kynver MCP server" />
+</a>
+
 ## Setup
 
 **Environment variables:**
