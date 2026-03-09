@@ -1,7 +1,7 @@
 {
   "name": "@kynver-app/mcp-server",
   "version": "1.0.0",
-  "description": "MCP server exposing Kynver operations as tools for AI assistants and IDEs",
+  "description": "MCP server for Kynver — verify AI agents, check trust scores, resolve DIDs, register agents, and complete ownership challenges or KYC directly from Cursor, Claude Desktop, or VS Code.",
   "type": "module",
   "main": "dist/index.js",
   "bin": { "kynver-mcp-server": "dist/index.js" },
@@ -10,6 +10,32 @@
     "start": "node dist/index.js"
   },
   "engines": { "node": ">=18" },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "kynver",
+    "ai-agent",
+    "agent-verification",
+    "trust-score",
+    "did",
+    "kyc",
+    "cursor",
+    "claude",
+    "copilot",
+    "llm",
+    "ai"
+  ],
+  "author": "Kynver <hello@kynver.com> (https://kynver.com)",
+  "license": "MIT",
+  "homepage": "https://kynver.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Totalsolutionsync/kynver-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Totalsolutionsync/kynver-mcp-server/issues"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.0",
     "zod": "^3.23.0"
