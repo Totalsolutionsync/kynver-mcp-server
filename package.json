@@ -1,15 +1,20 @@
 {
   "name": "@kynver-app/mcp-server",
   "version": "1.0.0",
-  "description": "MCP server for Kynver — verify AI agents, check trust scores, resolve DIDs, register agents, and complete ownership challenges or KYC directly from Cursor, Claude Desktop, or VS Code.",
+  "description": "MCP server for Kynver \u2014 verify AI agents, check trust scores, resolve DIDs, register agents, and complete ownership challenges or KYC directly from Cursor, Claude Desktop, or VS Code.",
   "type": "module",
   "main": "dist/index.js",
-  "bin": { "kynver-mcp-server": "dist/index.js" },
+  "bin": {
+    "kynver-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "node --max-old-space-size=8192 ../../node_modules/typescript/bin/tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "check:hygiene": "node scripts/check-repo-hygiene.mjs"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "keywords": [
     "mcp",
     "model-context-protocol",
